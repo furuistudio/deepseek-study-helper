@@ -3,14 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>极简题库解析助手 - Alt+Q 秒答 · 鼠标右键划框识题</title>
+  <title>极简题库解析助手 - 主人的深夜刷题猫娘搭子喵~</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(135deg, #f5f7ff 0%, #eaf0ff 100%); color: #16181d; }
-    .wrap { max-width: 980px; margin: 0 auto; padding: 54px 24px 64px; text-align: center; }
-    .badge { display: inline-block; background: #fff; color: #4d6bfe; font-weight: 700; font-size: 13px; padding: 5px 14px; border-radius: 99px; box-shadow: 0 4px 12px rgba(77,107,254,0.12); margin-bottom: 16px; }
-    h1 { font-size: 36px; margin: 0 0 12px; letter-spacing: -0.01em; }
-    p.lead { font-size: 16px; color: #586174; max-width: 680px; margin: 0 auto 28px; line-height: 1.7; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 36px 24px 64px; text-align: center; }
+    .api-alert {
+      background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%);
+      border: 2px solid #f59e0b; border-radius: 18px; padding: 16px 22px;
+      max-width: 880px; margin: 0 auto 26px; text-align: left;
+      box-shadow: 0 10px 26px rgba(245, 158, 11, 0.14);
+    }
+    .api-alert h2 { margin: 0 0 6px; font-size: 20px; font-weight: 800; color: #b45309; }
+    .api-alert p { margin: 0; font-size: 13.5px; color: #78350f; line-height: 1.65; }
+    .badge { display: inline-block; background: #fff; color: #4d6bfe; font-weight: 700; font-size: 13px; padding: 5px 15px; border-radius: 99px; box-shadow: 0 4px 12px rgba(77,107,254,0.12); margin-bottom: 14px; }
+    h1 { font-size: 35px; margin: 0 0 12px; letter-spacing: -0.01em; }
+    p.lead { font-size: 16px; color: #586174; max-width: 720px; margin: 0 auto 24px; line-height: 1.75; }
+    .btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn { text-decoration: none; font-size: 14px; font-weight: 700; padding: 10px 22px; border-radius: 99px; transition: transform 0.15s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: #4d6bfe; color: #fff; box-shadow: 0 8px 20px rgba(77,107,254,0.25); }
+    .btn-ghost { background: #fff; color: #3654e6; border: 1px solid rgba(77,107,254,0.22); }
     .video-shell {
       margin: 0 auto 38px; max-width: 920px; border-radius: 20px; overflow: hidden;
       background: #fff; padding: 8px; border: 1px solid rgba(77, 107, 254, 0.16);
@@ -28,19 +41,30 @@
 </head>
 <body>
   <div class="wrap">
-    <span class="badge">v2.8.1 · 纯本地直连 · 自备 API Key 永久免费</span>
-    <h1>极简题库解析助手</h1>
-    <p class="lead">支持 Edge / Chrome / Firefox / 油猴脚本猫全平台运行。按 <strong>Alt + Q</strong> 一键呼出半透明悬浮解析，或按住<strong>鼠标右键拖拽划框</strong>精准识别高数线代公式与几何配图。</p>
+    <div class="api-alert">
+      <h2>⚠️ 领养前必看！！本插件需要主人【自己接 API Key】才能用哦喵！！</h2>
+      <p>本工具完全免费开源、无中间商抽成，不内置公共付费接口！装好后按 <strong>Alt + Q</strong> 点右上角 <strong>⚙</strong>，填入你在 <code>platform.deepseek.com</code> 或硅基流动申请的 API Key（直连官方原价，刷几百道题才几分钱，也支持免 Key 本地 Ollama）即可立即开刷喵！！</p>
+    </div>
+
+    <span class="badge">v2.8.2 · 深夜刷题猫娘搭子 · 全新 2D 数学分式与简答题无乱码排版喵~</span>
+    <h1>极简题库解析助手 🐾</h1>
+    <p class="lead">喵呜~ 按 <strong>Alt + Q</strong> 一秒召唤半透明小窗，或者在网页上<strong>按住鼠标右键爪爪一划拉</strong>，不管是高数微积分图还是分式递推大题都能秒出解析！自带 2D 上下分式排版与零乱码纯文本复制喵~</p>
+
+    <div class="btns">
+      <a class="btn btn-primary" href="https://greasyfork.org/zh-CN/scripts/608055" target="_blank" rel="noopener">油猴 / 脚本猫一键安装</a>
+      <a class="btn btn-ghost" href="https://addons.mozilla.org/zh-CN/firefox/addon/deepseek-study-helper/" target="_blank" rel="noopener">Firefox 扩展商店安装</a>
+      <a class="btn btn-ghost" href="https://github.com/furuistudio/deepseek-study-helper/releases" target="_blank" rel="noopener">Edge / Chrome 扩展包下载</a>
+    </div>
 
     <div class="video-shell">
       <video src="./math_exam_demo.mp4" autoplay loop muted playsinline controls></video>
-      <div class="video-cap">高等数学 & 线性代数测试卷全功能实机演示：Alt+Q 直出秒答 → 右键划框识图 → 深思精算 → 思维链彩蛋</div>
+      <div class="video-cap">凌晨 01:18 高数真卷自救实录：Alt+Q 直出秒答 → 右键拉框识积分图 → 简答大题 2D 分式排版 & 无乱码粘贴 → 摸头内心 OS 彩蛋喵~</div>
     </div>
 
     <div class="grid">
-      <div class="card"><h3>鼠标右键聚光灯框选</h3><p>网页任意位置按住右键拉框即裁即答，纯内存处理零截图落盘，普通单击右键依然保留原生菜单，按 Esc 随时取消。</p></div>
-      <div class="card"><h3>0 延迟直出 + 核验链</h3><p>内置 VERIFY 先核验后落笔机制与「直出 / 快思 / 深思」三档一键切换，原题号智能对齐，三层快捷复制。</p></div>
-      <div class="card"><h3>零后端隐私架构</h3><p>API Key 仅保存在本机浏览器本地存储中，直连官方接口或免 Key 本地 Ollama，无任何中转服务器与个人信息收集。</p></div>
+      <div class="card"><h3>🐾 鼠标右键爪爪拉框选题</h3><p>网页太乱或者全是公式图？按住右键往下一拉就能框题秒答！平时正常单击右键照样弹原装菜单，拉歪了按 Esc 随时取消喵~</p></div>
+      <div class="card"><h3>✨ 高数 2D 分式 & 简答漂亮排版</h3><p>内置零依赖数学排版引擎，上下分式、根号、上下标和 (1)(2) 步骤清清爽爽，点答案条复制自动转成无乱码纯文本粘进答题框！</p></div>
+      <div class="card"><h3>🛡️ 零服务器 · 零落盘超安心</h3><p>Key 只存在主人自己浏览器里，截图在内存看完立刻擦掉绝不存硬盘，只读讲题绝不乱改网页或乱点交卷喵！</p></div>
     </div>
     <footer>by furuiStudio · <a href="./privacy.html">隐私权政策（Privacy Policy）</a></footer>
   </div>
