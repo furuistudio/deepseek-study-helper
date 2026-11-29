@@ -3,63 +3,110 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>极简题库解析助手 3.0 (DeepSeek 秒答) - 🐟水课自动答 · 支持学习通/智慧树/雨课堂/MOOC/高数右键框选</title>
-  <meta name="description" content="免费开源的深夜刷题猫娘搭子 3.0！自备 DeepSeek API Key 纯本地直连，Alt+Q 静默呼出不乱耗算力，一键点亮「🐟水课」无论是否切页自动给答案！默认快思全科防错+数理化精算不烂尾，45分钟同题秒回，右键拉框识图与 2D 分式无乱码排版，适配 Edge/Chrome/Firefox/油猴。" />
-  <meta name="keywords" content="DeepSeek题库助手,刷题脚本,油猴搜题,水课自动答,学习通,超星,智慧树,雨课堂,中国大学MOOC,头歌,PTA,高数搜题,右键框选识题,浏览器扩展,Tampermonkey" />
+  <title>极简题库解析助手 3.0 (DeepSeek 搜题插件) - 学习通/智慧树/雨课堂/MOOC/PTA 🐟水课自动答与高数右键划框</title>
+  <link rel="icon" type="image/png" href="./mascot_icon.png" />
+  <meta name="description" content="免费开源的深夜刷题猫娘搭子 3.0！自备 DeepSeek API Key 纯本地直连，支持超星学习通、智慧树、雨课堂、中国大学MOOC、头歌、PTA全网课搜题与高数解析。Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页自动给答案（不降档），点「识图」暂停待右键划框，2D 分式无乱码复制！" />
+  <meta name="keywords" content="DeepSeek题库助手,刷题脚本,油猴搜题,水课自动答,超星学习通,智慧树知到,雨课堂,中国大学MOOC,头歌,PTA,高数搜题,右键框选识题,浏览器扩展,Tampermonkey,Greasy Fork" />
   <link rel="canonical" href="https://furuistudio.github.io/deepseek-study-helper/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="极简题库解析助手 v3.0.0 · 🐟水课自动答 + 深夜刷题猫娘搭子喵~" />
-  <meta property="og:description" content="Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页出现新题自动秒答！精简「快思/深思」双档+数理化精算防烂尾+45分钟同题秒回+高数 2D 分式无乱码排版！" />
+  <meta property="og:title" content="极简题库解析助手 v3.0 · 🐟水课自动答 + 学习通/智慧树/雨课堂/MOOC DeepSeek 搜题插件" />
+  <meta property="og:description" content="Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页出现新题自动秒答（不降档）！点「识图」先暂停待右键划框，高数 2D 分式无乱码复制！" />
   <meta property="og:url" content="https://furuistudio.github.io/deepseek-study-helper/" />
   <meta property="og:image" content="https://furuistudio.github.io/deepseek-study-helper/og_preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="极简题库解析助手 v3.0.0 · 🐟水课自动答 + DeepSeek 快思精算" />
-  <meta name="twitter:description" content="免费开源自备 API Key！支持 Alt+Q 静默呼出、一键开启「🐟水课」全自动给答案、右键划框识图与高数 2D 分式无乱码排版。" />
+  <meta name="twitter:title" content="极简题库解析助手 v3.0 · 🐟水课自动答 + DeepSeek 快思精算" />
+  <meta name="twitter:description" content="免费开源自备 API Key！支持学习通/智慧树/雨课堂/MOOC/PTA、一键「🐟水课」自动答、右键划框识图与高数 2D 分式无乱码排版。" />
   <meta name="twitter:image" content="https://furuistudio.github.io/deepseek-study-helper/og_preview.png" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "极简题库解析助手 (DeepSeek Study Helper)",
-    "applicationCategory": "EducationalApplication",
-    "operatingSystem": "Windows, macOS, Linux (Edge, Chrome, Firefox, Tampermonkey)",
-    "softwareVersion": "3.0.0",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
-    "url": "https://furuistudio.github.io/deepseek-study-helper/",
-    "downloadUrl": "https://greasyfork.org/zh-CN/scripts/608055"
-  }
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "极简题库解析助手 3.0 (DeepSeek Study Helper)",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Windows, macOS, Linux (Edge, Chrome, Firefox, Tampermonkey)",
+      "softwareVersion": "3.0.0",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+      "url": "https://furuistudio.github.io/deepseek-study-helper/",
+      "downloadUrl": "https://greasyfork.org/zh-CN/scripts/608055"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "极简题库解析助手免费吗？怎么获取 DeepSeek API Key？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "插件 100% 免费开源无会员费，采用 BYOK 直连模式。前往 DeepSeek 开放平台（platform.deepseek.com）或硅基流动申请 sk- 开头的 API Key（官方原价刷几百道题仅需几分钱，硅基流动新号还常有免费体验额度；也可免 Key 直连本机 Ollama），按 Alt+Q 点右上角设置齿轮填入保存即可。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持超星学习通、智慧树、雨课堂、中国大学 MOOC 和 PTA 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "全部支持！已内置跨域嵌套 iframe 穿透、MathML/MathJax 公式原样读取与字体加密识别，配合「🐟水课」自动思考开关与鼠标右键拉框识图，可顺畅应对各类网课与高校内网题库。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「🐟 水课」模式和「识图」模式有什么区别？会降低思考强度吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会！「🐟 水课」按钮唯一功能是开启自动思考（严格保持你当前选中的快思或深思强度绝不降档），无论是否翻页、滚动或原地刷题均自动给答案；点击「识图」会立即暂停当前及自动思考并进入待划区状态，只在你按住鼠标右键划框选定区域后才精准识图（零截图落盘）。"
+          }
+        }
+      ]
+    }
+  ]
   </script>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(135deg, #f5f7ff 0%, #eaf0ff 100%); color: #16181d; }
-    .wrap { max-width: 980px; margin: 0 auto; padding: 36px 24px 64px; text-align: center; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 34px 24px 64px; text-align: center; }
     .api-alert {
       background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%);
       border: 2px solid #f59e0b; border-radius: 18px; padding: 16px 22px;
-      max-width: 880px; margin: 0 auto 26px; text-align: left;
+      max-width: 880px; margin: 0 auto 24px; text-align: left;
       box-shadow: 0 10px 26px rgba(245, 158, 11, 0.14);
     }
-    .api-alert h2 { margin: 0 0 6px; font-size: 20px; font-weight: 800; color: #b45309; }
+    .api-alert h2 { margin: 0 0 6px; font-size: 19px; font-weight: 800; color: #b45309; }
     .api-alert p { margin: 0; font-size: 13.5px; color: #78350f; line-height: 1.65; }
+    .hero-head { display: inline-flex; align-items: center; gap: 14px; justify-content: center; margin-bottom: 10px; }
+    .hero-avatar { width: 52px; height: 52px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 6px 18px rgba(77,107,254,0.22); }
     .badge { display: inline-block; background: #fff; color: #4d6bfe; font-weight: 700; font-size: 13px; padding: 5px 15px; border-radius: 99px; box-shadow: 0 4px 12px rgba(77,107,254,0.12); margin-bottom: 14px; }
-    h1 { font-size: 35px; margin: 0 0 12px; letter-spacing: -0.01em; }
-    p.lead { font-size: 16px; color: #586174; max-width: 740px; margin: 0 auto 24px; line-height: 1.75; }
-    .btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
-    .btn { text-decoration: none; font-size: 14px; font-weight: 700; padding: 10px 22px; border-radius: 99px; transition: transform 0.15s ease; }
+    h1 { font-size: 34px; margin: 0; letter-spacing: -0.01em; }
+    p.lead { font-size: 15.5px; color: #586174; max-width: 760px; margin: 10px auto 24px; line-height: 1.75; }
+    .btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .btn { text-decoration: none; font-size: 14px; font-weight: 700; padding: 10px 20px; border-radius: 99px; transition: transform 0.15s ease, box-shadow 0.15s ease; }
     .btn:hover { transform: translateY(-1px); }
     .btn-primary { background: #4d6bfe; color: #fff; box-shadow: 0 8px 20px rgba(77,107,254,0.25); }
     .btn-ghost { background: #fff; color: #3654e6; border: 1px solid rgba(77,107,254,0.22); }
+    .btn-star { background: #16181d; color: #fff; box-shadow: 0 8px 18px rgba(22,24,29,0.16); }
     .video-shell {
-      margin: 0 auto 38px; max-width: 920px; border-radius: 20px; overflow: hidden;
+      margin: 0 auto 36px; max-width: 920px; border-radius: 20px; overflow: hidden;
       background: #fff; padding: 8px; border: 1px solid rgba(77, 107, 254, 0.16);
       box-shadow: 0 22px 56px rgba(15, 23, 42, 0.11), 0 4px 16px rgba(77, 107, 254, 0.08);
     }
     .video-shell video { width: 100%; height: auto; display: block; border-radius: 13px; }
     .video-cap { font-size: 12.5px; color: #64748b; margin-top: 8px; padding-bottom: 2px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; text-align: left; margin-top: 24px; }
+    .sec-title { font-size: 22px; margin: 38px 0 14px; color: #16181d; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; text-align: left; margin-bottom: 24px; }
+    .step-card { background: #fff; padding: 20px; border-radius: 16px; border: 1px solid rgba(77,107,254,0.12); box-shadow: 0 8px 22px rgba(15,23,42,0.04); }
+    .step-num { display: inline-flex; width: 26px; height: 26px; align-items: center; justify-content: center; border-radius: 50%; background: #eef2ff; color: #3654e6; font-weight: 800; font-size: 13px; margin-right: 8px; }
+    .step-card h3 { margin: 0 0 8px; font-size: 15.5px; color: #16181d; display: flex; align-items: center; }
+    .step-card p { margin: 0; font-size: 13.5px; color: #586174; line-height: 1.65; }
+    .step-card a { color: #3654e6; font-weight: 600; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; text-align: left; margin-top: 20px; }
     .card { background: #fff; padding: 22px; border-radius: 16px; border: 1px solid rgba(15,23,42,0.06); box-shadow: 0 10px 28px rgba(15,23,42,0.05); }
     .card h3 { margin: 0 0 8px; font-size: 16px; color: #3654e6; }
     .card p { margin: 0; font-size: 13.5px; color: #586174; line-height: 1.65; }
+    .faq { text-align: left; max-width: 880px; margin: 20px auto 0; display: grid; gap: 10px; }
+    .faq details { background: #fff; border-radius: 14px; padding: 14px 18px; border: 1px solid rgba(15,23,42,0.06); }
+    .faq summary { font-weight: 700; font-size: 14.5px; color: #16181d; cursor: pointer; }
+    .faq p { margin: 10px 0 0; font-size: 13.5px; color: #586174; line-height: 1.68; }
     footer { margin-top: 48px; font-size: 13px; color: #8e96a8; }
     footer a { color: #4d6bfe; text-decoration: none; }
   </style>
@@ -71,14 +118,18 @@
       <p>本工具完全免费开源、无中间商抽成，不内置公共付费接口！装好后按 <strong>Alt + Q</strong> 点右上角 <strong>⚙</strong>，填入你在 <code>platform.deepseek.com</code> 或硅基流动申请的 API Key（直连官方原价，刷几百道题才几分钱，也支持免 Key 本地 Ollama）即可立即开刷喵！！</p>
     </div>
 
-    <span class="badge">v3.0.0 · 静默启动不烧算力 · 🐟水课全自动秒答 · 快思/深思双档防烂尾 · 高数 2D 分式无乱码喵~</span>
-    <h1>极简题库解析助手 3.0 🐾</h1>
-    <p class="lead">喵呜~ 按 <strong>Alt + Q</strong> 静默召唤半透明小窗，一键点亮可爱的<strong>「🐟 水课」</strong>按钮，无论切不切页出现新题统统自动给答案！平时还可按住<strong>鼠标右键拉框识题</strong>，自带数理化精算、45 分钟同题秒回与 2D 上下分式无乱码复制喵~</p>
+    <span class="badge">v3.0 · 静默启动不烧算力 · 🐟水课自动思考不降档 · 识图暂停划区 · 高数 2D 分式无乱码喵~</span>
+    <div class="hero-head">
+      <img class="hero-avatar" src="./mascot_icon.png" alt="极简题库解析助手猫娘头像" />
+      <h1>极简题库解析助手 3.0 🐾</h1>
+    </div>
+    <p class="lead">支持 <strong>超星学习通 / 智慧树 / 雨课堂 / 中国大学 MOOC / 头歌 / PTA</strong> 全网课！按 <strong>Alt + Q</strong> 静默召唤半透明小窗，点亮<strong>「🐟 水课」</strong>无论切不切页自动给答案（绝不降档），点<strong>「识图」</strong>先暂停等待<strong>按住鼠标右键拉框</strong>精准识图，自带 2D 上下分式无乱码粘贴喵~</p>
 
     <div class="btns">
       <a class="btn btn-primary" href="https://greasyfork.org/zh-CN/scripts/608055" target="_blank" rel="noopener">Greasy Fork 油猴一键安装</a>
       <a class="btn btn-ghost" href="https://addons.mozilla.org/zh-CN/firefox/addon/deepseek-study-helper/" target="_blank" rel="noopener">Firefox 扩展商店安装</a>
-      <a class="btn btn-ghost" href="https://github.com/furuistudio/deepseek-study-helper/releases" target="_blank" rel="noopener">Edge / Chrome 扩展包下载</a>
+      <a class="btn btn-ghost" href="https://github.com/furuistudio/deepseek-study-helper/releases" target="_blank" rel="noopener">Edge / Chrome 离线包下载</a>
+      <a class="btn btn-star" href="https://github.com/furuistudio/deepseek-study-helper" target="_blank" rel="noopener">⭐ GitHub 开源仓库</a>
     </div>
 
     <div class="video-shell">
@@ -86,12 +137,45 @@
       <div class="video-cap">v3.0 全程清晰字幕演示：Alt+Q 静默呼出 → 点亮「🐟水课」自动思考（不降档）→ 点「识图」暂停待划区 + 右键拉框 → 深思 2D 分式排版 & 无乱码粘贴喵~</div>
     </div>
 
+    <h2 class="sec-title">🚀 30 秒极速上手指南（新手零门槛）</h2>
+    <div class="steps">
+      <div class="step-card">
+        <h3><span class="step-num">1</span>10 秒领一把 API Key</h3>
+        <p>前往 <a href="https://platform.deepseek.com/" target="_blank" rel="noopener">DeepSeek 开放平台</a>（充几块钱刷几千题，均价几百题几分钱）或 <a href="https://cloud.siliconflow.cn/" target="_blank" rel="noopener">硅基流动</a>（新用户常有免费体验额度）创建 <code>sk-...</code> 密钥；本地 Ollama 可直接免 Key！</p>
+      </div>
+      <div class="step-card">
+        <h3><span class="step-num">2</span>一键装进浏览器</h3>
+        <p>推荐直接通过 <a href="https://greasyfork.org/zh-CN/scripts/608055" target="_blank" rel="noopener">Greasy Fork 篡改猴</a> 1 秒安装（已内置头像与壁纸，支持跨标签同步与跨域 iframe）；也可在上方下载 Edge / Chrome / Firefox 原生扩展包。</p>
+      </div>
+      <div class="step-card">
+        <h3><span class="step-num">3</span>进题库按 Alt + Q 开刷</h3>
+        <p>点小窗右上角 <strong>⚙</strong> 粘入 Key 保存。平时点「本屏 / 整页」按需答题；刷水课点亮 <strong>「🐟 水课」</strong> 全自动秒答；遇到纯图或公式乱码点 <strong>「识图」</strong> 后按住鼠标右键拉框即可！</p>
+      </div>
+    </div>
+
     <div class="grid">
       <div class="card"><h3>🐟 静默启动 & 一键「水课」自动思考</h3><p>打开小窗默认不乱跑算力；点亮可爱的「🐟 水课」按钮唯一功能就是开启自动思考（严格保持当前「快思/深思」强度绝不降档），无论是否切页出新题自动给答案！</p></div>
-      <div class="card"><h3>✨ 快思/深思双档 & 高数 2D 分式</h3><p>砍掉易错无思考档，默认「快思」全科防错+数理化特值验算且绝不截断；45分钟同题 0 秒复现，右键拉框识图 + 零乱码纯文本一键粘贴！</p></div>
-      <div class="card"><h3>🛡️ 零服务器 · 零落盘超安心</h3><p>Key 只存在主人自己浏览器里，截图在内存看完立刻擦掉绝不存硬盘，只读讲题绝不乱改网页或乱点交卷喵！</p></div>
+      <div class="card"><h3>🖱️ 识图暂停 + 右键划框 & 2D 分式</h3><p>点「识图」先暂停思考绝不乱拍整屏，按住鼠标右键框选才精准识图；默认「快思」全科防错+数理化验算，45分钟同题 0 秒复现，点答案条零乱码纯文本直粘！</p></div>
+      <div class="card"><h3>🛡️ 零服务器 · 零落盘超安心</h3><p>Key 只存在主人自己浏览器里，截图在内存看完立刻擦掉绝不存硬盘，只读讲题绝不乱改网页或乱点交卷喵！觉得好用欢迎点上方 GitHub Star 支持~</p></div>
     </div>
-    <footer>by furuiStudio · <a href="./privacy.html">隐私权政策（Privacy Policy）</a></footer>
+
+    <h2 class="sec-title">💡 常见问题秒答 (FAQ)</h2>
+    <div class="faq">
+      <details>
+        <summary>安装油猴脚本后，为什么按 Alt + Q 没看到弹窗或需要更新？</summary>
+        <p>请确认篡改猴里已启用脚本并刷新当前网页（注意浏览器新建标签页和 <code>edge://</code> 设置页不允许油猴注入，需在普通网页或题库页测试）；也可以直接点浏览器右上角篡改猴图标，在菜单里点「🐾 呼出 / 隐藏答题小窗」。</p>
+      </details>
+      <details>
+        <summary>「🐟 水课」模式会为了求快自动降低思考强度吗？</summary>
+        <p>绝对不会！「🐟 水课」的唯一功能是自动检测页面新题（翻页、滚屏、单页换题、跨域 iframe 换题）并自动思考，你选「快思」就用快思，选「深思」就原样用深思。</p>
+      </details>
+      <details>
+        <summary>鼠标右键划框会影响平时正常的右键复制/菜单吗？</summary>
+        <p>完全不会！只有按住右键拖拽超过 14px 才会出现聚光灯选框，平时正常单击右键 100% 保留浏览器原装右键菜单；拉框中途按 <code>Esc</code> 即可取消。</p>
+      </details>
+    </div>
+
+    <footer>by furuiStudio · <a href="https://github.com/furuistudio/deepseek-study-helper" target="_blank" rel="noopener">GitHub</a> · <a href="https://greasyfork.org/zh-CN/scripts/608055" target="_blank" rel="noopener">Greasy Fork</a> · <a href="./privacy.html">隐私权政策（Privacy Policy）</a></footer>
   </div>
 </body>
 </html>
