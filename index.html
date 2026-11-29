@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>极简题库解析助手 (DeepSeek 秒答) - 支持学习通/智慧树/雨课堂/MOOC/高数右键框选识题</title>
-  <meta name="description" content="免费开源的深夜刷题猫娘搭子！自备 DeepSeek API Key 纯本地直连，按 Alt+Q 唤出小窗，默认快思全科防错+数理化精算不烂尾，45分钟同题秒回，按住鼠标右键拉框识图，自带 2D 数学上下分式无乱码排版，适配 Edge/Chrome/Firefox/油猴。" />
-  <meta name="keywords" content="DeepSeek题库助手,刷题脚本,油猴搜题,学习通,超星,智慧树,雨课堂,中国大学MOOC,头歌,PTA,高数搜题,右键框选识题,浏览器扩展,Tampermonkey" />
+  <title>极简题库解析助手 3.0 (DeepSeek 秒答) - 🐟水课自动答 · 支持学习通/智慧树/雨课堂/MOOC/高数右键框选</title>
+  <meta name="description" content="免费开源的深夜刷题猫娘搭子 3.0！自备 DeepSeek API Key 纯本地直连，Alt+Q 静默呼出不乱耗算力，一键点亮「🐟水课」无论是否切页自动给答案！默认快思全科防错+数理化精算不烂尾，45分钟同题秒回，右键拉框识图与 2D 分式无乱码排版，适配 Edge/Chrome/Firefox/油猴。" />
+  <meta name="keywords" content="DeepSeek题库助手,刷题脚本,油猴搜题,水课自动答,学习通,超星,智慧树,雨课堂,中国大学MOOC,头歌,PTA,高数搜题,右键框选识题,浏览器扩展,Tampermonkey" />
   <link rel="canonical" href="https://furuistudio.github.io/deepseek-study-helper/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="极简题库解析助手 v2.8.4 · 主人的深夜刷题猫娘搭子喵~" />
-  <meta property="og:description" content="按 Alt+Q 一秒呼出半透明小窗，或按住鼠标右键拉框识题！精简「快思/深思」双档+数理化精算防烂尾+45分钟同题秒回+高数 2D 分式无乱码排版！" />
+  <meta property="og:title" content="极简题库解析助手 v3.0.0 · 🐟水课自动答 + 深夜刷题猫娘搭子喵~" />
+  <meta property="og:description" content="Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页出现新题自动秒答！精简「快思/深思」双档+数理化精算防烂尾+45分钟同题秒回+高数 2D 分式无乱码排版！" />
   <meta property="og:url" content="https://furuistudio.github.io/deepseek-study-helper/" />
   <meta property="og:image" content="https://furuistudio.github.io/deepseek-study-helper/og_preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="极简题库解析助手 v2.8.4 · DeepSeek 快思精算与右键划框识题" />
-  <meta name="twitter:description" content="免费开源自备 API Key！支持 Alt+Q 悬浮解析、右键划框识图、快思/深思双档数理化验算与高数 2D 分式无乱码排版。" />
+  <meta name="twitter:title" content="极简题库解析助手 v3.0.0 · 🐟水课自动答 + DeepSeek 快思精算" />
+  <meta name="twitter:description" content="免费开源自备 API Key！支持 Alt+Q 静默呼出、一键开启「🐟水课」全自动给答案、右键划框识图与高数 2D 分式无乱码排版。" />
   <meta name="twitter:image" content="https://furuistudio.github.io/deepseek-study-helper/og_preview.png" />
   <script type="application/ld+json">
   {
@@ -23,7 +23,7 @@
     "name": "极简题库解析助手 (DeepSeek Study Helper)",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Windows, macOS, Linux (Edge, Chrome, Firefox, Tampermonkey)",
-    "softwareVersion": "2.8.4",
+    "softwareVersion": "3.0.0",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
     "url": "https://furuistudio.github.io/deepseek-study-helper/",
     "downloadUrl": "https://greasyfork.org/zh-CN/scripts/608055"
@@ -43,7 +43,7 @@
     .api-alert p { margin: 0; font-size: 13.5px; color: #78350f; line-height: 1.65; }
     .badge { display: inline-block; background: #fff; color: #4d6bfe; font-weight: 700; font-size: 13px; padding: 5px 15px; border-radius: 99px; box-shadow: 0 4px 12px rgba(77,107,254,0.12); margin-bottom: 14px; }
     h1 { font-size: 35px; margin: 0 0 12px; letter-spacing: -0.01em; }
-    p.lead { font-size: 16px; color: #586174; max-width: 720px; margin: 0 auto 24px; line-height: 1.75; }
+    p.lead { font-size: 16px; color: #586174; max-width: 740px; margin: 0 auto 24px; line-height: 1.75; }
     .btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
     .btn { text-decoration: none; font-size: 14px; font-weight: 700; padding: 10px 22px; border-radius: 99px; transition: transform 0.15s ease; }
     .btn:hover { transform: translateY(-1px); }
@@ -71,9 +71,9 @@
       <p>本工具完全免费开源、无中间商抽成，不内置公共付费接口！装好后按 <strong>Alt + Q</strong> 点右上角 <strong>⚙</strong>，填入你在 <code>platform.deepseek.com</code> 或硅基流动申请的 API Key（直连官方原价，刷几百道题才几分钱，也支持免 Key 本地 Ollama）即可立即开刷喵！！</p>
     </div>
 
-    <span class="badge">v2.8.4 · 快思/深思极简双档 · 数理化精算防烂尾 · 45分钟同题秒回 · 高数 2D 分式无乱码喵~</span>
-    <h1>极简题库解析助手 🐾</h1>
-    <p class="lead">喵呜~ 按 <strong>Alt + Q</strong> 一秒召唤半透明小窗，或者在网页上<strong>按住鼠标右键爪爪一划拉</strong>，默认「快思」全科防错+数理化特化验算不截断，压轴大题切「深思」，自带 2D 上下分式排版与零乱码纯文本复制喵~</p>
+    <span class="badge">v3.0.0 · 静默启动不烧算力 · 🐟水课全自动秒答 · 快思/深思双档防烂尾 · 高数 2D 分式无乱码喵~</span>
+    <h1>极简题库解析助手 3.0 🐾</h1>
+    <p class="lead">喵呜~ 按 <strong>Alt + Q</strong> 静默召唤半透明小窗，一键点亮可爱的<strong>「🐟 水课」</strong>按钮，无论切不切页出现新题统统自动给答案！平时还可按住<strong>鼠标右键拉框识题</strong>，自带数理化精算、45 分钟同题秒回与 2D 上下分式无乱码复制喵~</p>
 
     <div class="btns">
       <a class="btn btn-primary" href="https://greasyfork.org/zh-CN/scripts/608055" target="_blank" rel="noopener">Greasy Fork 油猴一键安装</a>
@@ -83,12 +83,12 @@
 
     <div class="video-shell">
       <video src="./math_exam_demo.mp4" autoplay loop muted playsinline controls></video>
-      <div class="video-cap">凌晨 01:18 高数真卷自救实录：Alt+Q 快思防错秒答 → 右键拉框识积分图 → 简答大题切深思 2D 分式排版 & 无乱码粘贴 → 摸头内心 OS 彩蛋喵~</div>
+      <div class="video-cap">v3.0 全程清晰字幕演示：Alt+Q 静默呼出 → 点亮「🐟水课」自动秒答 → 右键拉框识积分图 → 深思 2D 分式排版 & 无乱码粘贴 → 摸头内心 OS 彩蛋喵~</div>
     </div>
 
     <div class="grid">
-      <div class="card"><h3>🐾 快思/深思双档 + 数理化精算</h3><p>砍掉容易写错的无思考档，默认「快思」全科核验+数理化特值验算且绝不中途截断；45分钟内同题 0 秒复现，点 ↻ 或重选档位即刻重算覆盖记忆！</p></div>
-      <div class="card"><h3>✨ 右键拉框 & 高数 2D 分式排版</h3><p>按住鼠标右键一拉即可框选任意公式图/电路图秒答（不影响正常单击右键）；内置零依赖 2D 分式引擎，点击答案条自动转成无乱码纯文本粘进答题框！</p></div>
+      <div class="card"><h3>🐟 静默启动 & 一键「水课」自动答</h3><p>打开小窗默认不乱跑算力；刷水课点亮可爱的「🐟 水课」按钮，无论翻页、切标签、滚动还是单页原地刷出新题，自动检测并秒给答案（免疫倒计时跳秒）！</p></div>
+      <div class="card"><h3>✨ 快思/深思双档 & 高数 2D 分式</h3><p>砍掉易错无思考档，默认「快思」全科防错+数理化特值验算且绝不截断；45分钟同题 0 秒复现，右键拉框识图 + 零乱码纯文本一键粘贴！</p></div>
       <div class="card"><h3>🛡️ 零服务器 · 零落盘超安心</h3><p>Key 只存在主人自己浏览器里，截图在内存看完立刻擦掉绝不存硬盘，只读讲题绝不乱改网页或乱点交卷喵！</p></div>
     </div>
     <footer>by furuiStudio · <a href="./privacy.html">隐私权政策（Privacy Policy）</a></footer>
