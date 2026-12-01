@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>极简题库解析助手 3.0 (DeepSeek 搜题插件) - 学习通/智慧树/雨课堂/MOOC/PTA 🐟水课自动答与高数右键划框</title>
+  <title>极简题库解析助手 3.1 (DeepSeek 搜题插件) - 学习通/智慧树/雨课堂/MOOC/PTA 🐟水课自动答与识图专属右键划框</title>
   <link rel="icon" type="image/png" href="./mascot_icon.png" />
-  <meta name="description" content="免费开源的深夜刷题猫娘搭子 3.0！自备 DeepSeek API Key 纯本地直连，支持超星学习通、智慧树、雨课堂、中国大学MOOC、头歌、PTA全网课搜题与高数解析。Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页自动给答案（不降档），点「识图」暂停待右键划框，2D 分式无乱码复制！" />
-  <meta name="keywords" content="DeepSeek题库助手,刷题脚本,油猴搜题,水课自动答,超星学习通,智慧树知到,雨课堂,中国大学MOOC,头歌,PTA,高数搜题,右键框选识题,浏览器扩展,Tampermonkey,Greasy Fork" />
+  <meta name="description" content="免费开源的深夜刷题猫娘搭子 3.1！自备 DeepSeek API Key 纯本地直连，支持超星学习通、智慧树、雨课堂、中国大学MOOC、头歌、PTA全网课搜题与高数解析。Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页自动给答案（不降档），仅点「识图」开启右键划框（平时100%零干扰），2D 分式无乱码复制！" />
+  <meta name="keywords" content="DeepSeek题库助手,刷题脚本,油猴搜题,水课自动答,超星学习通,智慧树知到,雨课堂,中国大学MOOC,头歌,PTA,高数搜题,识图右键框选,浏览器扩展,Tampermonkey,Greasy Fork" />
   <link rel="canonical" href="https://furuistudio.github.io/deepseek-study-helper/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="极简题库解析助手 v3.0 · 🐟水课自动答 + 学习通/智慧树/雨课堂/MOOC DeepSeek 搜题插件" />
-  <meta property="og:description" content="Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页出现新题自动秒答（不降档）！点「识图」先暂停待右键划框，高数 2D 分式无乱码复制！" />
+  <meta property="og:title" content="极简题库解析助手 v3.1 · 🐟水课自动答 + 识图专属右键划框 DeepSeek 搜题插件" />
+  <meta property="og:description" content="Alt+Q 静默呼出不烧算力，点亮「🐟水课」无论是否切页出现新题自动秒答（不降档）！仅点「识图」启用右键划框平时零干扰，高数 2D 分式无乱码复制！" />
   <meta property="og:url" content="https://furuistudio.github.io/deepseek-study-helper/" />
   <meta property="og:image" content="https://furuistudio.github.io/deepseek-study-helper/og_preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="极简题库解析助手 v3.0 · 🐟水课自动答 + DeepSeek 快思精算" />
-  <meta name="twitter:description" content="免费开源自备 API Key！支持学习通/智慧树/雨课堂/MOOC/PTA、一键「🐟水课」自动答、右键划框识图与高数 2D 分式无乱码排版。" />
+  <meta name="twitter:title" content="极简题库解析助手 v3.1 · 🐟水课自动答 + DeepSeek 快思精算" />
+  <meta name="twitter:description" content="免费开源自备 API Key！支持学习通/智慧树/雨课堂/MOOC/PTA、一键「🐟水课」自动答、仅识图模式开启右键划框（平时零干扰）与高数 2D 分式无乱码排版。" />
   <meta name="twitter:image" content="https://furuistudio.github.io/deepseek-study-helper/og_preview.png" />
   <script type="application/ld+json">
   [
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "极简题库解析助手 3.0 (DeepSeek Study Helper)",
+      "name": "极简题库解析助手 3.1 (DeepSeek Study Helper)",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Windows, macOS, Linux (Edge, Chrome, Firefox, Tampermonkey)",
-      "softwareVersion": "3.0.0",
+      "softwareVersion": "3.1.0",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
       "url": "https://furuistudio.github.io/deepseek-study-helper/",
       "downloadUrl": "https://greasyfork.org/zh-CN/scripts/608055"
@@ -55,7 +55,7 @@
           "name": "「🐟 水课」模式和「识图」模式有什么区别？会降低思考强度吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不会！「🐟 水课」按钮唯一功能是开启自动思考（严格保持你当前选中的快思或深思强度绝不降档），无论是否翻页、滚动或原地刷题均自动给答案；点击「识图」会立即暂停当前及自动思考并进入待划区状态，只在你按住鼠标右键划框选定区域后才精准识图（零截图落盘）。"
+            "text": "不会！「🐟 水课」按钮唯一功能是开启自动思考（严格保持你当前选中的快思或深思强度绝不降档），无论是否翻页、滚动或原地刷题均自动给答案；点击「识图」会立即暂停当前及自动思考并仅在识图模式下开启鼠标右键划框（平时 100% 不拦截右键拖拽/手势），退出识图或关闭小窗立刻恢复原生右键，全程零截图落盘。"
           }
         }
       ]
@@ -118,12 +118,12 @@
       <p>本工具完全免费开源、无中间商抽成，不内置公共付费接口！装好后按 <strong>Alt + Q</strong> 点右上角 <strong>⚙</strong>，填入你在 <code>platform.deepseek.com</code> 或硅基流动申请的 API Key（直连官方原价，刷几百道题才几分钱，也支持免 Key 本地 Ollama）即可立即开刷喵！！</p>
     </div>
 
-    <span class="badge">v3.0 · 静默启动不烧算力 · 🐟水课自动思考不降档 · 识图暂停划区 · 高数 2D 分式无乱码喵~</span>
+    <span class="badge">v3.1 · 静默启动不烧算力 · 🐟水课自动思考不降档 · 仅识图开启右键划框（平时零干扰）· 高数 2D 分式无乱码喵~</span>
     <div class="hero-head">
       <img class="hero-avatar" src="./mascot_icon.png" alt="极简题库解析助手猫娘头像" />
-      <h1>极简题库解析助手 3.0 🐾</h1>
+      <h1>极简题库解析助手 3.1 🐾</h1>
     </div>
-    <p class="lead">支持 <strong>超星学习通 / 智慧树 / 雨课堂 / 中国大学 MOOC / 头歌 / PTA</strong> 全网课！按 <strong>Alt + Q</strong> 静默召唤半透明小窗，点亮<strong>「🐟 水课」</strong>无论切不切页自动给答案（绝不降档），点<strong>「识图」</strong>先暂停等待<strong>按住鼠标右键拉框</strong>精准识图，自带 2D 上下分式无乱码粘贴喵~</p>
+    <p class="lead">支持 <strong>超星学习通 / 智慧树 / 雨课堂 / 中国大学 MOOC / 头歌 / PTA</strong> 全网课！按 <strong>Alt + Q</strong> 静默召唤半透明小窗，点亮<strong>「🐟 水课」</strong>无论切不切页自动给答案（绝不降档）；<strong>仅点击「识图」时启用鼠标右键划框</strong>，平时 100% 不打扰右键手势与菜单，自带 2D 上下分式无乱码粘贴喵~</p>
 
     <div class="btns">
       <a class="btn btn-primary" href="https://greasyfork.org/zh-CN/scripts/608055" target="_blank" rel="noopener">Greasy Fork 油猴一键安装</a>
@@ -155,7 +155,7 @@
 
     <div class="grid">
       <div class="card"><h3>🐟 静默启动 & 一键「水课」自动思考</h3><p>打开小窗默认不乱跑算力；点亮可爱的「🐟 水课」按钮唯一功能就是开启自动思考（严格保持当前「快思/深思」强度绝不降档），无论是否切页出新题自动给答案！</p></div>
-      <div class="card"><h3>🖱️ 识图暂停 + 右键划框 & 2D 分式</h3><p>点「识图」先暂停思考绝不乱拍整屏，按住鼠标右键框选才精准识图；默认「快思」全科防错+数理化验算，45分钟同题 0 秒复现，点答案条零乱码纯文本直粘！</p></div>
+      <div class="card"><h3>🖱️ 仅识图开启右键划框 & 2D 分式</h3><p>未点「识图」时彻底关闭划框，日常右键/手势零干扰！点「识图」后暂停思考并启用右键划框（再点或关闭小窗即退出）；默认「快思」全科防错+数理化验算，45分钟同题 0 秒复现，点答案条零乱码直粘！</p></div>
       <div class="card"><h3>🛡️ 零服务器 · 零落盘超安心</h3><p>Key 只存在主人自己浏览器里，截图在内存看完立刻擦掉绝不存硬盘，只读讲题绝不乱改网页或乱点交卷喵！觉得好用欢迎点上方 GitHub Star 支持~</p></div>
     </div>
 
@@ -170,8 +170,8 @@
         <p>绝对不会！「🐟 水课」的唯一功能是自动检测页面新题（翻页、滚屏、单页换题、跨域 iframe 换题）并自动思考，你选「快思」就用快思，选「深思」就原样用深思。</p>
       </details>
       <details>
-        <summary>鼠标右键划框会影响平时正常的右键复制/菜单吗？</summary>
-        <p>完全不会！只有按住右键拖拽超过 14px 才会出现聚光灯选框，平时正常单击右键 100% 保留浏览器原装右键菜单；拉框中途按 <code>Esc</code> 即可取消。</p>
+        <summary>鼠标右键划框会影响平时正常的右键菜单或鼠标手势吗？</summary>
+        <p><strong>完全不会（v3.1 重磅优化）！</strong>未点击「识图」按钮时，划框功能完全处于关闭状态，日常浏览、右键菜单与右键鼠标手势 100% 零干扰；只有主动点击「识图」开启划框模式后才支持按住右键拖拽框选，再次点击「识图」、点「退出识图」或关闭小窗即自动恢复原生右键，拉框中途按 <code>Esc</code> 也可取消。</p>
       </details>
     </div>
 
