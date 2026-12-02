@@ -5,9 +5,9 @@
 
 ---
 
-# 极简题库解析助手 (v3.1.0) 🐾
+# 极简题库解析助手 (v3.1.1) 🐾
 
-> 喵呜~ 主人的深夜刷题猫娘搭子 **v3.1.0 重大体验更新**来啦！支持 **Microsoft Edge / Chrome / Firefox / 油猴（Tampermonkey）** 全平台运行。  
+> 喵呜~ 主人的深夜刷题猫娘搭子 **v3.1.1** 来啦！支持 **Microsoft Edge / Chrome / Firefox / 油猴（Tampermonkey）** 全平台运行。  
 > 默认按 **`Alt + Q`** **静默呼出不乱烧算力**；一键点亮超可爱的 **「🐟 水课」** 开关，**无论是否切页出现新题自动秒答**；**未点击「识图」时彻底关闭右键划框（日常右键与手势 100% 零干扰）**！搭配**精简「快思/深思」双档防烂尾 + 数理化精算 + 45分钟同题秒回 + 高数 2D 分式无乱码排版**喵！
 
 ![v3.0 高等数学测试卷与水课自动答全功能演示（带清晰字幕）](./math_exam_demo.gif)
@@ -18,7 +18,7 @@
 
 - **Greasy Fork 油猴脚本直装**：`https://greasyfork.org/zh-CN/scripts/608055`
 - **Firefox 官方扩展商店**：`https://addons.mozilla.org/zh-CN/firefox/addon/deepseek-study-helper/`
-- **Edge / Chrome 离线包 & 最新源码包**：前往本仓库右侧 **[Releases](./releases)** 下载最新版 `v3.1.0`
+- **Edge / Chrome 离线包 & 最新源码包**：前往本仓库右侧 **[Releases](./releases)** 下载最新版 `v3.1.1`
 - **在线高清字幕实机视频主页**：`https://furuistudio.github.io/deepseek-study-helper/` · **[隐私权政策 (Privacy Policy)](./privacy.html)**
 
 ---
